@@ -15,7 +15,7 @@ tags:
 <img src="/assets/img/wargame/mobilehacking.kr/MiniShop_1.PNG" width="400">
 
 Activity는 admin, main, login 3개가 있다.
-
+s
 앱을 켜면 login 화면이 있고
 
 <img src="/assets/img/wargame/mobilehacking.kr/MiniShop_2.PNG" width="400">
@@ -31,7 +31,7 @@ privatestaticfinalStringVALID_USER="guest";
 
 flag 형식이 3개가 있나보다. 
 
-우선 가장 눈에 보이는 쿠폰은
+우선 가장 눈에 보이는 쿠폰은s
 
 ```java
 /* JADX INFO: renamed from: lambda$onCreate$0$mobilehacking-kr-minishop-MainActivity, reason: not valid java name */
