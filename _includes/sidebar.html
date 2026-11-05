@@ -40,15 +40,7 @@
     <!-- the real tabs -->
     {% for tab in site.tabs %}
     <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}">
-      {% assign tab_href = tab.url | relative_url %}
-      {% if tab.url == '/about/' and site.resume.pdf_url %}
-        {% assign tab_href = site.resume.pdf_url %}
-        {% assign first_tab_href_char = tab_href | slice: 0 %}
-        {% if first_tab_href_char == '/' %}
-          {% assign tab_href = tab_href | relative_url %}
-        {% endif %}
-      {% endif %}
-      <a href="{{ tab_href }}" class="nav-link">
+      <a href="{{ tab.url | relative_url }}" class="nav-link">
         <i class="fa-fw {{ tab.icon }} ml-xl-3 mr-xl-3 unloaded"></i>
         {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}
 
