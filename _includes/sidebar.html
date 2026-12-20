@@ -40,11 +40,16 @@
     <!-- the real tabs -->
     {% for tab in site.tabs %}
     <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}">
+      {% if tab.external_url %}
+      <a href="{{ tab.external_url }}" class="nav-link" target="_blank" rel="noopener noreferrer">
+      {% else %}
       <a href="{{ tab.url | relative_url }}" class="nav-link">
+      {% endif %}
         <i class="fa-fw {{ tab.icon }} ml-xl-3 mr-xl-3 unloaded"></i>
         {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}
 
         <span>{{ site.data.locales[site.lang].tabs.[tab_name] | default: tab.title | upcase }}</span>
+        {% if tab.external_url %}<i class="fas fa-arrow-up-right-from-square ext-mark" aria-hidden="true"></i>{% endif %}
       </a>
     </li> <!-- .nav-item -->
     {% endfor %}

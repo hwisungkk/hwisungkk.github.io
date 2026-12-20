@@ -36,3 +36,11 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
 #sidebar .sidebar-bottom > button.mode-toggle {
   grid-column: 1 / -1;
 }
+
+/* external tab (e.g. ABOUT → Notion) */
+#sidebar .nav-link .ext-mark {
+  font-size: 0.55rem;
+  margin-left: 0.35rem;
+  vertical-align: 0.15rem;
+  opacity: 0.45;
+}
