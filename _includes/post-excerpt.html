@@ -1,0 +1,30 @@
+{%- comment -%}
+  Plain-text preview of a post for lists (home, related posts).
+  Code blocks, tables and headings are dropped first, so the preview
+  reads like the opening sentences instead of terminal output or
+  section titles glued into the text.
+{%- endcomment -%}
+{%- assign _excerpt = include.content | markdownify -%}
+{%- assign _drop = 'pre,table,h1,h2,h3,h4,h5,h6' | split: ',' -%}
+{%- for _tag in _drop -%}
+  {%- assign _open = '<' | append: _tag -%}
+  {%- assign _close = '</' | append: _tag | append: '>' -%}
+  {%- if _excerpt contains _open -%}
+    {%- assign _parts = _excerpt | split: _open -%}
+    {%- capture _excerpt -%}
+      {%- for _part in _parts -%}
+        {%- if forloop.first -%}
+          {{ _part }}
+        {%- elsif _part contains _close -%}
+          {%- comment -%}
+            keep what follows the closing tag; the trailing space stops split
+            from dropping an empty tail. A part with no closing tag is the start
+            of a nested element (Rouge puts <pre> inside <pre>), so it is dropped.
+          {%- endcomment -%}
+          {{ _part | append: ' ' | split: _close | last }}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- _excerpt | strip_html | strip | truncate: 200 | escape_once -}}
