@@ -44,3 +44,49 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
   vertical-align: 0.15rem;
   opacity: 0.45;
 }
+
+/* Korean: wrap between words, not in the middle of one */
+body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* dark mode: dim the sidebar image so it doesn't glare next to the dark page */
+@mixin dark-sidebar {
+  --sidebar-muted-color: #9b9ba1;
+  --sidebar-active-color: #ececec;
+  --nav-cursor-color: #ececec;
+
+  #sidebar {
+    background-image:
+      linear-gradient(rgba(27, 27, 30, 0.8), rgba(27, 27, 30, 0.8)),
+      url('/assets/img/side_back.jpg');
+
+    a {
+      color: #a4a4aa;
+    }
+
+    .site-title a {
+      color: #d2d2d6;
+    }
+
+    #avatar > a {
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+  }
+}
+
+html {
+  @media (prefers-color-scheme: light) {
+    &[data-mode="dark"] {
+      @include dark-sidebar;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-mode]),
+    &[data-mode="dark"] {
+      @include dark-sidebar;
+    }
+  }
+}
