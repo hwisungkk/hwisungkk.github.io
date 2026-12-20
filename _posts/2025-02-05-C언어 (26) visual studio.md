@@ -5,9 +5,6 @@ last_modified_at: 2025-02-05 21:00:04 +09:00
 categories: [language, C Language]
 tags:
   [
-    'C언어',
-    'C Language',
-    'C언어 기초'
   ]
 ---
 # **C언어 (26) visual studio**

@@ -5,9 +5,7 @@ last_modified_at: 2025-07-19 18:57:04 +09:00
 categories: [algorithm, theory]
 tags:
   [
-    greedy,
-    그리디,
-    알고리즘
+    '그리디'
   ]
 --- 
 # **greedy algorithm**

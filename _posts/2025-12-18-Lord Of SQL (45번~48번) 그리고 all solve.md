@@ -6,8 +6,6 @@ last_modified_at: 2025-12-18 05:55:12 +09:00
 categories: [wargame, Lord Of SQL]
 tags:
   [
-    'wargame',
-    'Lord of SQL'
   ]
 ---
 

@@ -5,10 +5,9 @@ last_modified_at: 2025-05-01 09:11:23 +09:00
 categories: [algorithm, theory]
 tags:
   [
-    stack,
-    queue,
-    deque,
-    알고리즘
+    '스택',
+    '큐',
+    '덱'
   ]
 --- 
 # **stack, queue, deque**

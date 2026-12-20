@@ -7,9 +7,7 @@ categories: [algorithm, boj]
 tags:
   [
     '다익스트라',
-    '최단 경로',
-    '백준',                  
-    '31008'
+    '최단 경로'
   ]
 ---
 # **Road To The LegenD,**

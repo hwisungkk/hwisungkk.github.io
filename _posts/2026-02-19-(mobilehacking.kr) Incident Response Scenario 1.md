@@ -5,7 +5,6 @@ last_modified_at: 2026-02-19 06:41:59 +09:00
 categories: [wargame, mobilehacking.kr]
 tags:
   [
-    'mobilehacking.kr',
     'forensic'
   ]
 ---

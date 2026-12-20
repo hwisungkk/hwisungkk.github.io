@@ -5,8 +5,7 @@ last_modified_at: 2025-10-09 17:24:54 +09:00
 categories: [wargame, cryptohack.org]
 tags:
   [
-    'cryptohack.org',
-    'general'
+    'crypto'
   ]
 ---
 

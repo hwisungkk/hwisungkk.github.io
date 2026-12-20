@@ -6,9 +6,7 @@ categories: [algorithm, boj]
 tags:
   [
     '다이나믹 프로그래밍',
-    '배낭 문제',
-    '백준',
-    '5954'
+    '배낭 문제'
   ]
 ---
 # **Dividing the Gold**

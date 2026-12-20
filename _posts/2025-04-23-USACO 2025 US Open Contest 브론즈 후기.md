@@ -5,8 +5,6 @@ last_modified_at: 2025-04-23 03:25:58 +09:00
 categories: [algorithm, USACO]
 tags:
   [
-    'USACO',
-    '유사코',
   ]
 ---
 # **USACO 2025 US Open Contest bronze**

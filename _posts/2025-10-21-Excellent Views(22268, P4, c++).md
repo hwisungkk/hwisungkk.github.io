@@ -6,9 +6,7 @@ last_modified_at: 2025-10-21 21:33:15 +09:00
 categories: [algorithm, boj]
 tags:
   [
-    '정렬',
-    '백준',                  
-    '22268'
+    '정렬'
   ]
 ---
 # **Excellent Views**

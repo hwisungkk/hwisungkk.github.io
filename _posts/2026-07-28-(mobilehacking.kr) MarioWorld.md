@@ -5,7 +5,6 @@ last_modified_at: 2026-07-28 02:48:43 +09:00
 categories: [wargame, mobilehacking.kr]
 tags:
   [
-    'mobilehacking.kr',
     'reversing'
   ]
 ---

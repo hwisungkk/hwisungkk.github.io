@@ -5,9 +5,7 @@ last_modified_at: 2025-10-25 03:44:23 +09:00
 categories: [algorithm, theory]
 tags:
   [
-    DP,
-    dynamic programming,
-    알고리즘
+    '다이나믹 프로그래밍'
   ]
 --- 
 # **dynamic programming**

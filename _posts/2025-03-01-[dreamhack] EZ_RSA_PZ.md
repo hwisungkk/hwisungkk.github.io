@@ -5,9 +5,7 @@ last_modified_at: 2025-03-01 03:14:55 +09:00
 categories: [wargame, dreamhack]
 tags:
   [
-    'dreamhack',
-    'crypto',
-    'level 4'
+    'crypto'
   ]
 ---
 

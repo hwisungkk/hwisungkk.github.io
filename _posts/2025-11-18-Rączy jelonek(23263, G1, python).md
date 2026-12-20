@@ -6,9 +6,7 @@ last_modified_at: 2025-11-18 10:05:33 +09:00
 categories: [algorithm, boj]
 tags:
   [
-    '수학',
-    '백준',                  
-    '8446'
+    '수학'
   ]
 ---
 # **Rączy jelonek**

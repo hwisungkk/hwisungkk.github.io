@@ -5,9 +5,7 @@ last_modified_at: 2025-02-18 21:24:11 +09:00
 categories: [algorithm, boj]
 tags:
   [
-    '브루트 포스',
-    '백준',
-    '12318'
+    '브루트포스'
   ]
 ---
 # **Consonants (Large)**

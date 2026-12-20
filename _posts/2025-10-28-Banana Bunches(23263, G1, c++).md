@@ -7,9 +7,7 @@ categories: [algorithm, boj]
 tags:
   [
     '누적합',
-    '다이나믹 프로그래밍',
-    '백준',                  
-    '23263'
+    '다이나믹 프로그래밍'
   ]
 ---
 # **Banana Bunches**
